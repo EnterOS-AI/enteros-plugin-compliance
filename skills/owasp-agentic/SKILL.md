@@ -1,6 +1,7 @@
 ---
 name: owasp-agentic
 description: "Enforce OWASP Top 10 for Agentic Applications. Use when a workspace handles untrusted input (user messages, scraped web content, file uploads) or when it would be catastrophic if the agent ran away with unlimited tool calls. Gates prompt injection + excessive agency."
+runtime: [claude_code]  # installed via AgentskillsAdaptor
 ---
 
 # OWASP Agentic Compliance
