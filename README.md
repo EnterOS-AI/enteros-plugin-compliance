@@ -54,6 +54,17 @@ compliance:
 
 - `owasp-agentic` — agent-side guidance on OWASP Top 10 risks and mitigation patterns
 
+## Architecture
+
+```
+skills/
+  owasp-agentic/
+    SKILL.md   # Agent-side guidance on OWASP compliance gates
+adapters/
+  claude_code.py  # Installs skill via AgentskillsAdaptor; compliance hooks run as
+                  # pre-call gate inside the skill loader, not agent-callable tools
+```
+
 ## Known issues
 
 See [known-issues.md](known-issues.md).
